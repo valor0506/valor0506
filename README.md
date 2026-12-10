@@ -39,3 +39,16 @@ Previously, I interned as a Software Engineer at **Intellect Design Arena** (bui
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+
+---
+
+## 🚀 Featured Projects
+
+- **[AgentQueue](https://github.com/valor0506/AgentQueue)** — *FastAPI, Redis, Celery, PostgreSQL*  
+  Solves brittle, blocking AI execution by providing an asynchronous task queue with durable state checkpointing for long-running Python agents.
+- **[CPIS (Career Pipeline Intelligence System)](https://github.com/valor0506/CPIS)** — *FastAPI, LangGraph, Gemini API, ChromaDB*  
+  Eliminates manual job-fit guesswork by orchestrating multi-agent semantic retrieval and resume-to-role gap analysis in a single pipeline.
+- **[FinSight AI](https://github.com/valor0506/FinSight-AI)** — *FastAPI, PostgreSQL, Celery, Redis, JWT*  
+  Prevents API timeouts during heavy financial data synthesis by offloading report generation to fault-tolerant background workers.
+- **[CodityViz](https://github.com/valor0506/CodityViz)** — *React, Node.js, Express, MongoDB*  
+  Turns abstract algorithm execution into interactive step-by-step visual state transitions so learners can debug logic intuitively.
